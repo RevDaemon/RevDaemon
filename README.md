@@ -5,7 +5,7 @@ Create your own custom routes for AI bots on **any** Assetto Corsa track! Simply
 ---
 
 ### ⬇️ DOWNLOAD & FULL ACCESS
-> # 👉 **[CLICK HERE TO DOWNLOAD ON BOOSTY](https://boosty.to)** 👈
+> # 👉 **[CLICK HERE TO DOWNLOAD ON BOOSTY](https://boosty.to/revdaemon)** 👈
 > *Subscribe to get full access to the latest version of RevDaemon and all game modes.*
 
 ---
